@@ -1,0 +1,25 @@
+let pontuacao = 80;
+let nivel = ""
+let forca = 500
+let vida = 1000
+let mana = 400
+
+if ( pontuacao < 10) {
+   nivel = "Novato"; 
+} else if ( pontuacao > 20){
+    nivel = "Aprendiz"
+} else if ( pontuacao > 40){
+    nivel = "Intermediario"
+} else if ( pontuacao > 60){
+    nivel = "Avançando"
+} else if ( pontuacao > 80){
+    nivel = "Lendario"
+} else ( pontuacao > 100);{
+    nivel = "Mestre"
+}
+
+ console.log("Pontuaçao" , pontuacao );
+ console.log("Nivel do heroi " , nivel);
+ console.log("Seu heroi tem " , forca);
+ console.log("Possui" , vida);
+ console.log("Tem ", mana);
